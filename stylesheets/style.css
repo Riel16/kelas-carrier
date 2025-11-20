@@ -1,0 +1,600 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f1f6ff;
+  color: #444;
+}
+
+/* NAVBAR — WARNA SOFT */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #a9cfff, #cbe2ff);
+  box-shadow: 0 2px 10px #0001;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  animation: navFade 0.8s ease forwards;
+}
+
+.nav-left {
+  .nav-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+/* ⭐ MEMPERINDAH TULISAN "CLASS CARRIER" DI NAVBAR */
+.brand {
+  color: #0a3f91 !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 6px rgba(0, 65, 160, 0.18);
+  transition: 0.3s ease;
+}
+
+.brand:hover {
+  transform: scale(1.05);
+}
+
+.logo-nav {
+  width: 40px; /* Ukuran sedikit dikecilkan agar proporsional */
+  height: 40px;
+  object-fit: contain;
+  display: block;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #0a3f91 !important;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(120deg, #e8f0ff 60%, #d6e6ff 60%);
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 350px;
+  height: 100%;
+  background: rgba(70, 149, 255, 0.18);
+  border-radius: 50% 0 0 50%;
+}
+
+/* GAMBAR HERO + ANIMASI */
+.hero-image img {
+  width: 85px;
+  margin-bottom: 20px;
+  animation: heroBounce 1.4s ease forwards;
+  transform: scale(1);
+}
+
+@keyframes heroBounce {
+  0% {
+    opacity: 0;
+    transform: scale(0.75) translateY(20px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.15) translateY(-10px);
+  }
+  100% {
+    transform: scale(1.05) translateY(0);
+  }
+}
+
+/* ⭐ MENGEMBALIKAN TULISAN HERO KE VERSI SEMULA (TIDAK BESAR) */
+.hero h1 {
+  color: #0a65d5;
+  font-size: 40px; /* kembali ke ukuran normal */
+  font-weight: 700; /* kembali seperti default */
+  text-transform: none; /* bukan uppercase */
+  letter-spacing: 0px; /* tidak dilebarkan */
+  text-shadow: none; /* tidak memakai glow */
+  max-width: 700px;
+  margin: 0 auto 15px;
+}
+
+.hero p {
+  font-size: 17px;
+  max-width: 600px;
+  margin: 0 auto 25px;
+  color: #555;
+}
+
+.cta-button {
+  background: #0a65d5;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* BOX SECTION / CONTENT SECTION / FAQ */
+.box-section,
+.content-section,
+.faq-section {
+  width: 80%;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #e9f1ff, #e1ecff, #f4f8ff);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.content-section:hover,
+.faq-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+form input {
+  width: 48%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.btn-submit {
+  background: #0a65d5;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* SEARCH BAR */
+.search {
+  width: 50% !important;
+  max-width: 350px;
+  margin-left: 0 !important;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.card-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px; /* Lebih bulat */
+  box-shadow: 0 10px 30px rgba(10, 63, 145, 0.08); /* Shadow lebih soft */
+  border: 1px solid #eff2fa;
+  text-align: center;
+  transition: 0.35s ease;
+  cursor: pointer;
+
+  /* Flex agar konten rapi vertikal */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 280px; /* Tinggi minimum agar seragam */
+  width: 260px; /* Sedikit lebih lebar */
+  flex-shrink: 0; /* Mencegah card mengecil di dalam flex */
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(10, 63, 145, 0.15);
+  border-color: #dce5ff;
+}
+
+.card h3 {
+  margin: 15px 0 5px;
+  color: #0a3f91;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.card-photo {
+  width: 100px; /* Dibuat bulat sempurna */
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #eef4ff;
+  margin-bottom: 10px;
+}
+
+.tag {
+  display: inline-block;
+  background: #dfe7ff;
+  color: #0a65d5;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* FAQ */
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.faq-header {
+  padding: 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+}
+
+.faq-header h4 {
+  margin: 0;
+  color: #0a3f91;
+  font-size: 16px;
+}
+
+.faq-item {
+  background: white;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.faq-item h4 {
+  margin-bottom: 5px;
+  color: #0a65d5;
+}
+
+.faq-icon {
+  font-size: 20px;
+  color: #0a65d5;
+  transition: 0.3s;
+}
+
+.faq-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out;
+  background: #f9fbff;
+}
+
+.faq-body p {
+  padding: 20px;
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #eee;
+}
+
+/* State Aktif untuk FAQ */
+.faq-item.active .faq-icon {
+  transform: rotate(45deg); /* Icon berputar jadi X */
+}
+
+.faq-item.active .faq-body {
+  max-height: 200px; /* Batas tinggi saat dibuka */
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #0a65d5;
+}
+
+/* LOGIN SECTION */
+#auth-section {
+  display: block;
+}
+
+/* Wrapper utama untuk membagi layar */
+.auth-container {
+  display: flex;
+  background: #fff;
+  min-height: 85vh; /* Tinggi menyesuaikan layar dikurangi navbar */
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  margin: 20px auto;
+  max-width: 1200px; /* Agar tidak terlalu lebar di layar besar */
+  border-radius: 20px;
+}
+
+/* BAGIAN KIRI (GAMBAR) */
+.auth-left {
+  flex: 1;
+  background-image: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop"); /* Placeholder gambar kantor */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: none; /* Default hidden di HP */
+}
+
+/* Tampilkan gambar hanya di layar tablet ke atas */
+@media (min-width: 768px) {
+  .auth-left {
+    display: block;
+  }
+}
+
+/* Overlay biru tipis di atas gambar (opsional, biar teks terbaca kalau ada) */
+.auth-left::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 63, 145, 0.1);
+}
+
+/* BAGIAN KANAN (FORM) */
+.auth-right {
+  flex: 1;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  position: relative;
+}
+
+.auth-logo {
+  width: 80px;
+  margin-bottom: 20px;
+}
+
+.auth-title {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Override style form lama agar input jadi 1 kolom penuh */
+.auth-form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Jarak antar input */
+}
+
+/* Input khusus halaman auth */
+.auth-form input {
+  width: 100%; /* Full width */
+  padding: 15px;
+  border: 1px solid #eee;
+  background-color: #fdfdfd;
+  border-radius: 10px;
+  font-size: 14px;
+  box-sizing: border-box; /* Penting agar padding tidak menambah lebar */
+  transition: 0.3s;
+}
+
+.auth-form input:focus {
+  border-color: #0a65d5;
+  outline: none;
+  background-color: #fff;
+}
+
+/* Tombol Biru Besar */
+.btn-auth {
+  width: 100%;
+  padding: 15px;
+  background-color: #007bff; /* Warna biru cerah sesuai foto */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.btn-auth:hover {
+  background-color: #0056b3;
+}
+
+.btn-back-home {
+  position: absolute;
+  top: 25px;
+  left: 30px;
+  text-decoration: none;
+  color: #888;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-back-home:hover {
+  color: #0a65d5; /* Warna biru utama */
+  transform: translateX(-5px); /* Efek geser ke kiri sedikit saat di-hover */
+}
+
+/* Link kecil (Lupa password / Daftar) */
+.auth-links {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: -10px; /* Sedikit naik mendekati input */
+}
+
+.link-blue {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link-gray {
+  color: #888;
+  text-decoration: none;
+}
+
+.text-center {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* ANIMASI NORMAL SECTION */
+section {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeSlide 1.2s ease forwards;
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes navFade {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* POPUP */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-content {
+  background: white;
+  padding: 25px;
+  width: 300px;
+  border-radius: 15px;
+  text-align: center;
+  animation: fadeSlide 0.4s ease forwards;
+}
+
+.popup-content a {
+  display: inline-block;
+  background: #0a65d5;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  text-decoration: none;
+}
+
+.close-btn {
+  background: #ddd;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.marquee-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 20px 0;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  ); /* Efek fade di kiri-kanan */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+}
+
+/* Track yang bergerak */
+.marquee-track {
+  display: flex;
+  gap: 30px;
+  width: max-content; /* Lebar mengikuti konten */
+  animation: scrollLeft 25s linear infinite;
+}
+
+/* Saat hover, animasi berhenti agar user bisa klik */
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  } /* Geser 50% karena kita akan duplikasi konten di HTML */
+}
